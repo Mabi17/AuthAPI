@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<nav class="navbar">
+    <div class="navbar-container">
+        <h1 class="navbar-title">Panel de control</h1>
+        <p class="navbar-user">Bienvenid@, {{ session.username }}!</p>
+        <a href="{{ url_for('listar_tareas') }}" class="btn btn-primary">Tareas</a>
+        <a href="{{ url_for('logout') }}" class="btn btn-secondary">Cerrar sesión</a>
+    </div>
+</nav>
+
+{% endblock %}

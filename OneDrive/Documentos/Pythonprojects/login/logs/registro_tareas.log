@@ -1,0 +1,25 @@
+2025-03-19 23:53:44,914 - WARNING -  * Debugger is active!
+2025-03-19 23:53:44,930 - INFO -  * Debugger PIN: 591-978-539
+2025-03-19 23:57:51,749 - INFO -  * Detected change in 'c:\\Users\\mabi1\\OneDrive\\Documentos\\Pythonprojects\\login\\main.py', reloading
+2025-03-20 00:12:30,503 - INFO - Este es un mensaje de prueba
+2025-03-20 00:12:30,550 - WARNING -  * Debugger is active!
+2025-03-20 00:12:30,550 - INFO -  * Debugger PIN: 591-978-539
+2025-03-20 00:13:14,247 - INFO - Tarea eliminada: Inestigacion
+2025-03-20 00:13:14,249 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:14] "[32mPOST /tareas/eliminar/3 HTTP/1.1[0m" 302 -
+2025-03-20 00:13:14,270 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:14] "GET /tareas HTTP/1.1" 200 -
+2025-03-20 00:13:14,332 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-03-20 00:13:14,332 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:14] "[36mGET /static/css/styleLogin.css HTTP/1.1[0m" 304 -
+2025-03-20 00:13:48,560 - INFO - Tarea creada: Hornear, Descripción: Galletas, Fecha límite: 2025-03-06 00:00:00
+2025-03-20 00:13:48,560 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:48] "[32mPOST /tareas/nueva HTTP/1.1[0m" 302 -
+2025-03-20 00:13:48,568 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:48] "GET /tareas HTTP/1.1" 200 -
+2025-03-20 00:13:48,589 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:48] "[36mGET /static/css/styleLogin.css HTTP/1.1[0m" 304 -
+2025-03-20 00:13:48,589 - INFO - 127.0.0.1 - - [20/Mar/2025 00:13:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-03-20 00:16:15,389 - INFO -  * Detected change in 'c:\\Users\\mabi1\\OneDrive\\Documentos\\Pythonprojects\\login\\main.py', reloading
+2025-03-20 00:20:53,685 - INFO - Usuario: mabi17 - Tarea eliminada: Ecuaciones
+2025-03-20 00:21:12,189 - INFO - Usuario: mabi17 - Inicio de sesion
+2025-03-20 00:21:31,995 - INFO - Usuario: mabi17 - Tarea creada: Ecuaciones, Descripción: Matematicas, Fecha límite: 2025-03-26 00:00:00
+2025-03-20 00:24:05,850 - INFO - Usuario: mabi17 - Inicio de sesion
+2025-03-20 00:24:46,822 - INFO - Usuario: mabi17 - Tarea creada: Investigación, Descripción: Metodología, Fecha límite: 2025-03-21 00:00:00
+2025-03-20 00:25:02,470 - INFO - Usuario: mabi17 - Tarea eliminada: Ecuaciones
+2025-03-20 00:25:33,387 - INFO - Usuario: mabi17 - Tarea creada: Ecuaciones 1, Descripción: Matematicas, Fecha límite: 2025-03-27 00:00:00
+2025-03-20 00:26:19,176 - INFO - Usuario: mabi17 - Inicio de sesion

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "helpers.html" import render_field %}
+
+{% block content %}
+<div class="login-container">
+    <h1>Registro</h1>
+    <form method="POST">
+        {{ form.csrf_token }}
+        <dl>
+            {{ render_field(form.username, class_="form-control input-custom") }}
+            {{ render_field(form.password, class_="form-control input-custom") }}
+            {{ render_field(form.password2, class_="form-control input-custom") }}
+            {{ form.submit(class="btn btn-primary") }}
+        </dl>
+    </form>
+    <p class="register-link">¿Ya tienes una cuenta? <a href="{{ url_for('login') }}">Inicia sesión aquí</a></p>
+</div>
+
+<style>
+    body{
+        background: -webkit-linear-gradient(90deg, #9ecdff,#007bff);                          
+        background: linear-gradient(90deg, #007bff,#9ecdff);
+    }
+</style>
+{% endblock %}

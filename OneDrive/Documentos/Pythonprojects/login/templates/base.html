@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mabisystem</title>
+    <link rel="stylesheet" href="/static/css/styleLogin.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="flash">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        
+        <main class="content">
+            {% block content %}{% endblock %}
+        </main>
+
+    <footer class="footer">
+        <p>2025 - Mabisystem | Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
